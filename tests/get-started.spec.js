@@ -1,5 +1,5 @@
 const { test, expect } = require("@playwright/test");
-const { openLoginPage } = require("../helpers/loginHelper.js.");
+const { openLoginPage } = require("../helpers/loginHelper.js");
 
 test("EventHub login page loads", async ({ page }) => {
   // Playwright actions return Promises. `await` waits for each step
