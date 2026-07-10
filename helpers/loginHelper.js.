@@ -1,16 +1,5 @@
-// const { expect } = require("@playwright/test");
 
-// // Required helper: goes to /login and confirms the page loaded
-// // by checking the "Sign in to EventHub" heading is visible.
-// async function openLoginPage(page) {
-//   await page.goto("/login"); // resolves against baseURL from config
 
-//   await expect(
-//     page.getByRole("heading", { name: "Sign in to EventHub" })
-//   ).toBeVisible();
-// }
-
-// module.exports = { openLoginPage };
 
 const { test, expect } = require("@playwright/test");
 
